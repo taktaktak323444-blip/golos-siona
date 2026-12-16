@@ -2,7 +2,7 @@
 
 Сайт (`index.html`) читает `news.json`. Бот (`bot/bot.py`) каждые 20 минут через GitHub Actions
 берёт новые новости из лент израильских СМИ, пишет по ним заметки на RU/EN/HE и обновляет `news.json`.
-Всё бесплатно, кроме запросов к Claude API (центы за заметку).
+Всё бесплатно: хостинг на GitHub, ИИ — бесплатный Gemini от Google.
 
 ## 1. Репозиторий и хостинг
 1. Создай публичный репозиторий на GitHub, например `golos-siona`.
@@ -10,10 +10,11 @@
 3. Settings → Pages → Source: «Deploy from a branch», ветка `main`, папка `/ (root)`.
    Сайт будет по адресу `https://ТВОЙ-НИК.github.io/golos-siona/`.
 
-## 2. Ключ для ИИ
-1. Получи API-ключ на https://console.anthropic.com (нужно пополнить баланс).
+## 2. Ключ для ИИ (бесплатно)
+1. Зайди на https://aistudio.google.com с аккаунтом Google → Get API key → Create API key.
 2. В репозитории: Settings → Secrets and variables → Actions → New repository secret.
-   Имя: `ANTHROPIC_API_KEY`, значение: ключ.
+   Имя: `GEMINI_API_KEY`, значение: ключ.
+   (Вместо Gemini можно платный Claude: секрет `ANTHROPIC_API_KEY` с console.anthropic.com.)
    Ключ никогда не вставляй в код и не публикуй.
 
 ## 3. Запуск бота
