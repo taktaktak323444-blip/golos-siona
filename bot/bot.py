@@ -21,6 +21,9 @@ from pathlib import Path
 
 import feedparser
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import telegram_bot  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 NEWS_FILE = ROOT / "news.json"
 FEEDS_FILE = Path(__file__).resolve().parent / "feeds.json"
@@ -136,6 +139,7 @@ def main():
     known = {n["id"] for n in news}
 
     added = 0
+    fresh_notes = []
     for n, item in enumerate(collect(feeds, known)[:MAX_PER_RUN]):
         if n:
             time.sleep(15)  # бесплатный Gemini даёт всего несколько запросов в минуту
@@ -144,16 +148,23 @@ def main():
         except Exception as ex:  # noqa: BLE001
             print(f"[fail] {item['url']}: {ex}", file=sys.stderr)
             continue
-        news.append({
+        entry = {
             "id": item["id"], "source": item["source"], "url": item["url"],
             "published": item["published"], **note,
-        })
+        }
+        news.append(entry)
+        fresh_notes.append(entry)
         added += 1
         print(f"[ok] {item['source']}: {note['ru']['title']}")
 
     news.sort(key=lambda n: n["published"], reverse=True)
     NEWS_FILE.write_text(json.dumps(news[:KEEP], ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Добавлено: {added}")
+
+    telegram_bot.post_news(fresh_notes)
+    if fresh_notes:
+        time.sleep(5)  # дать Телеграму переслать посты в группу обсуждений
+    telegram_bot.post_rules()
 
 
 if __name__ == "__main__":
