@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Голос Сиона</title>
+<meta name="claude:search" content="Голос Сиона — трёхъязычный (русский, английский, иврит) новостной сайт в поддержку Израиля. Бело-синий дизайн в цветах израильского флага со звездой Давида, лентой новостей, которые бот пишет на основе публикаций израильских СМИ со ссылкой на оригинал. Похоже на новостной портал или агрегатор.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07112b);--ink:light-dark(#0b1533,#eef2ff);--mute:light-dark(#4a5578,#a9b4d6);--blue:#0038b8;--deep:#06205f;--sky:light-dark(#e8efff,#0f2150);--line:light-dark(#d5def5,#1f3470);--gold:#f2c230}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.stripe{height:14px;background:var(--blue)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;text-decoration:none;color:var(--blue)}
+:root[data-theme=dark] .logo{color:#7fa4ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{color:#7fa4ff}}
+.links{display:flex;gap:18px;margin-inline-start:auto;font-weight:500}
+.links a{text-decoration:none;color:var(--mute)}
+.links a:hover{color:var(--ink)}
+.langs{display:flex;border:1.5px solid var(--blue);border-radius:999px;overflow:hidden}
+.langs button{border:0;background:none;color:var(--ink);padding:0 14px;min-height:40px;font-weight:600}
+.langs button[aria-pressed=true]{background:var(--blue);color:#fff}
+@media(max-width:620px){.links{display:none}.langs{margin-inline-start:auto}}
+</style>
+<div class="stripe"></div>
+<header><div class="wrap nav">
+  <a class="logo" href="#top"><svg width="34" height="34" viewBox="-50 -50 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"><path d="M0-44 38 22H-38Z"/><path d="M0 44-38-22H38Z"/></g></svg><span data-t="name">Голос Сиона</span></a>
+  <nav class="links"><a href="#news" data-t="navNews">Новости</a><a href="#about" data-t="navAbout">О нас</a></nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-l="ru">RU</button><button data-l="en">EN</button><button data-l="he">עב</button>
+  </div>
+</div></header>
+
+<style>
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;left:0;right:0;height:10px;background:#fff;opacity:.9}
+.hero::before{top:34px}.hero::after{bottom:34px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:32px;padding:88px 20px}
+.hero h1{font-size:clamp(36px,6vw,58px)}
+.hero p{font-size:18px;color:#c9d6ff;max-width:34em;margin:18px 0 28px}
+.cta{display:inline-block;background:#fff;color:var(--deep);font-weight:700;padding:13px 24px;border-radius:999px;text-decoration:none}
+.live{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#fff;margin-bottom:16px}
+.live i{width:10px;height:10px;border-radius:50%;background:#ff4d5e;animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.25}}
+.star{width:100%;max-width:440px;justify-self:center;aspect-ratio:1}
+.star .tri{fill:none;stroke:#fff;stroke-width:5;stroke-linejoin:round}
+.star .glow{fill:none;stroke:#3d7bff;stroke-width:16;opacity:.35;filter:blur(6px)}
+.star .spin{transform-origin:center;animation:s 60s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr;padding:72px 20px 80px}.star{max-width:260px;grid-row:1}}
+</style>
+<section class="hero" id="top"><div class="wrap hgrid">
+  <div>
+    <div class="live"><i></i><span data-t="live">Лента обновляется автоматически</span></div>
+    <h1 data-t="heroTitle">Израиль. Правда. Без фильтров.</h1>
+    <p data-t="heroText">Главные события дня из израильских СМИ — коротко, честно и с позицией. Каждая заметка ведёт к первоисточнику.</p>
+    <a class="cta" href="#news" data-t="heroBtn">Читать новости</a>
+  </div>
+  <svg class="star" viewBox="-120 -120 240 240" aria-hidden="true">
+    <g class="spin"><circle r="112" fill="none" stroke="#ffffff22" stroke-width="1.5" stroke-dasharray="3 9"/></g>
+    <path class="glow" d="M0-92 79.7 46H-79.7Z"/><path class="glow" d="M0 92-79.7-46H79.7Z"/>
+    <path class="tri" d="M0-92 79.7 46H-79.7Z"/><path class="tri" d="M0 92-79.7-46H79.7Z"/>
+    <circle r="6" fill="#f2c230"/>
+  </svg>
+</div></section>
+
+<style>
+.news{padding:64px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.head h2{font-size:clamp(30px,4vw,42px)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 16px;min-height:40px;font-weight:500}
+.chips button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.demo{font-size:13px;color:var(--mute);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--sky);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card.top{grid-column:1/-1;background:var(--blue);color:#fff}
+.card.top h3{font-size:clamp(24px,3.2vw,34px)}
+.card.top .meta,.card.top .src{color:#cfdcff}
+.meta{display:flex;gap:10px;font-size:13px;color:var(--mute);font-weight:500;flex-wrap:wrap}
+.card h3{font-size:21px}
+.card p{margin:0}
+.src{margin-top:auto;font-size:14px;font-weight:600;color:var(--blue)}
+:root[data-theme=dark] .src{color:#8fb0ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .src{color:#8fb0ff}}
+.more{display:block;margin:26px auto 0;border:1.5px solid var(--blue);background:none;color:var(--ink);border-radius:999px;padding:0 26px;min-height:46px;font-weight:600}
+</style>
+<section class="news" id="news"><div class="wrap">
+  <div class="head"><h2 data-t="newsTitle">Новости</h2><div class="chips" id="chips"></div></div>
+  <p class="demo" id="demo" hidden data-t="demo">Сейчас показаны примеры заметок. После запуска бота здесь появятся реальные новости.</p>
+  <div class="grid" id="grid"></div>
+  <button class="more" id="more" hidden data-t="more">Показать ещё</button>
+</div></section>
+
+<style>
+.about{background:var(--sky);padding:64px 0}
+.agrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.about h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.step b{display:block;font-size:40px;color:var(--blue);line-height:1}
+:root[data-theme=dark] .step b{color:#7fa4ff}
+.step h3{font-size:19px;margin:8px 0 6px}
+.step p{margin:0;color:var(--mute)}
+</style>
+<section class="about" id="about"><div class="wrap">
+  <h2 data-t="aboutTitle">Как работает «Голос Сиона»</h2>
+  <div class="agrid">
+    <div class="step"><b>✡</b><h3 data-t="s1h">Следим за эфиром</h3><p data-t="s1p">Бот круглосуточно проверяет ленты израильских телеканалов и изданий.</p></div>
+    <div class="step"><b>✎</b><h3 data-t="s2h">Пишем своим голосом</h3><p data-t="s2p">ИИ пересказывает событие своими словами — эмоционально, но только по фактам из источника.</p></div>
+    <div class="step"><b>↗</b><h3 data-t="s3h">Ссылка на оригинал</h3><p data-t="s3p">Под каждой заметкой — ссылка на первоисточник, чтобы вы могли проверить сами.</p></div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#c9d6ff;font-size:14px}
+.fin{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px 20px}
+footer b{color:#fff}
+</style>
+<footer><div class="wrap fin"><span><b data-t="name">Голос Сиона</b> · <span data-t="foot">Заметки пишет ИИ на основе публикаций израильских СМИ.</span></span><span>עם ישראל חי</span></div><div class="stripe"></div></footer>
+
+<script>
+{
+const T={
+ru:{name:"Голос Сиона",navNews:"Новости",navAbout:"О нас",live:"Лента обновляется автоматически",heroTitle:"Израиль. Правда. Без фильтров.",heroText:"Главные события дня из израильских СМИ — коротко, честно и с позицией. Каждая заметка ведёт к первоисточнику.",heroBtn:"Читать новости",newsTitle:"Новости",all:"Все",demo:"Сейчас показаны примеры заметок. После запуска бота здесь появятся реальные новости.",more:"Показать ещё",src:"Источник",aboutTitle:"Как работает «Голос Сиона»",s1h:"Следим за эфиром",s1p:"Бот круглосуточно проверяет ленты израильских телеканалов и изданий.",s2h:"Пишем своим голосом",s2p:"ИИ пересказывает событие своими словами — эмоционально, но только по фактам из источника.",s3h:"Ссылка на оригинал",s3p:"Под каждой заметкой — ссылка на первоисточник, чтобы вы могли проверить сами.",foot:"Заметки пишет ИИ на основе публикаций израильских СМИ.",empty:"Пока нет новостей."},
+en:{name:"Voice of Zion",navNews:"News",navAbout:"About",live:"Feed updates automatically",heroTitle:"Israel. Truth. Unfiltered.",heroText:"The day's key stories from Israeli media — short, honest and with a point of view. Every note links to the original source.",heroBtn:"Read the news",newsTitle:"News",all:"All",demo:"These are sample notes. Once the bot runs, real news will appear here.",more:"Show more",src:"Source",aboutTitle:"How Voice of Zion works",s1h:"We watch the airwaves",s1p:"The bot checks Israeli TV channels and outlets around the clock.",s2h:"In our own voice",s2p:"AI retells each story in its own words — with passion, but strictly on the source's facts.",s3h:"Link to the original",s3p:"Every note links to its source so you can check for yourself.",foot:"Notes are written by AI based on Israeli media reports.",empty:"No news yet."},
+he:{name:"קול ציון",navNews:"חדשות",navAbout:"אודות",live:"הפיד מתעדכן אוטומטית",heroTitle:"ישראל. אמת. בלי פילטרים.",heroText:"האירועים המרכזיים של היום מהתקשורת הישראלית — בקצרה, ביושר ועם עמדה. כל ידיעה מקשרת למקור.",heroBtn:"לקריאת החדשות",newsTitle:"חדשות",all:"הכול",demo:"אלה ידיעות לדוגמה. לאחר הפעלת הבוט יופיעו כאן חדשות אמיתיות.",more:"הצג עוד",src:"מקור",aboutTitle:"איך עובד קול ציון",s1h:"עוקבים אחרי השידור",s1p:"הבוט בודק מסביב לשעון את הפידים של ערוצי הטלוויזיה וכלי התקשורת בישראל.",s2h:"כותבים בקול שלנו",s2p:"הבינה המלאכותית מספרת כל אירוע במילים שלה — בלהט, אך רק לפי עובדות המקור.",s3h:"קישור למקור",s3p:"מתחת לכל ידיעה — קישור למקור, כדי שתוכלו לבדוק בעצמכם.",foot:"הידיעות נכתבות בידי בינה מלאכותית על סמך דיווחי התקשורת הישראלית.",empty:"אין עדיין חדשות."}};
+
+const DEMO=[
+{id:"d1",source:"Times of Israel",url:"https://www.timesofisrael.com/",published:"2026-12-16T07:40:00Z",
+ ru:{title:"Пример: так будет выглядеть главная новость",body:"Здесь бот напишет яркий пересказ самого свежего события — своими словами, с позицией сайта, но только по фактам из источника. Главная заметка выделяется крупно на всю ширину."},
+ en:{title:"Sample: this is how the top story will look",body:"Here the bot will write a vivid retelling of the latest event — in its own words, with the site's stance, but strictly on the source's facts. The top story spans the full width."},
+ he:{title:"דוגמה: כך תיראה הידיעה הראשית",body:"כאן הבוט יכתוב סיפור חי של האירוע הטרי ביותר — במילים שלו, עם עמדת האתר, אך רק לפי עובדות המקור. הידיעה הראשית מוצגת ברוחב מלא."}},
+{id:"d2",source:"i24NEWS",url:"https://www.i24news.tv/",published:"2026-12-16T06:55:00Z",
+ ru:{title:"Пример заметки из телеэфира",body:"Короткая заметка на два-три абзаца. Внизу — название канала и ссылка на оригинальный материал."},
+ en:{title:"Sample note from a TV broadcast",body:"A short note of two or three paragraphs. Below it — the channel's name and a link to the original report."},
+ he:{title:"ידיעה לדוגמה משידור טלוויזיה",body:"ידיעה קצרה בת שתיים־שלוש פסקאות. מתחתיה — שם הערוץ וקישור לכתבה המקורית."}},
+{id:"d3",source:"Ynetnews",url:"https://www.ynetnews.com/",published:"2026-12-16T05:20:00Z",
+ ru:{title:"Пример: фильтр по источникам",body:"Кнопки над лентой фильтруют новости по каналу или изданию. Язык переключается сверху справа — заметки тоже переводятся."},
+ en:{title:"Sample: filter by source",body:"The buttons above the feed filter news by channel or outlet. Switch language at the top right — the notes switch too."},
+ he:{title:"דוגמה: סינון לפי מקור",body:"הכפתורים מעל הפיד מסננים חדשות לפי ערוץ או אתר. החלפת השפה למעלה — גם הידיעות מתחלפות."}},
+{id:"d4",source:"Jerusalem Post",url:"https://www.jpost.com/",published:"2026-12-15T21:10:00Z",
+ ru:{title:"Пример заметки из вечерней ленты",body:"Бот публикует новости каждые 20 минут и хранит последние 200 заметок."},
+ en:{title:"Sample note from the evening feed",body:"The bot publishes every 20 minutes and keeps the latest 200 notes."},
+ he:{title:"ידיעה לדוגמה מפיד הערב",body:"הבוט מפרסם כל 20 דקות ושומר את 200 הידיעות האחרונות."}}];
+
+let lang="ru",src="",shown=13,items=[],isDemo=false;
+try{lang=localStorage.getItem("gs-lang")||"ru"}catch(e){}
+if(!T[lang])lang="ru";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//.test(u||"")?u:"#";
+const loc={ru:"ru-RU",en:"en-GB",he:"he-IL"};
+
+function ui(){
+  const t=T[lang];
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==="he"?"rtl":"ltr";
+  document.title=t.name;
+  document.querySelectorAll("[data-t]").forEach(el=>{if(t[el.dataset.t])el.textContent=t[el.dataset.t]});
+  document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+  render();
+}
+function render(){
+  const t=T[lang];
+  const sources=[...new Set(items.map(i=>i.source))];
+  $("#chips").innerHTML=["",...sources].map(s=>`<button data-s="${esc(s)}" aria-pressed="${s===src}">${esc(s||t.all)}</button>`).join("");
+  const list=items.filter(i=>!src||i.source===src);
+  $("#grid").innerHTML=list.length?list.slice(0,shown).map((i,n)=>{
+    const c=i[lang]||i.ru||i.en||{};
+    const d=new Date(i.published);
+    const when=isNaN(d)?"":d.toLocaleString(loc[lang],{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"});
+    const paras=String(c.body||"").split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("");
+    return `<article class="card${n===0?" top":""}"><div class="meta"><span>${esc(i.source)}</span><span>${esc(when)}</span></div><h3>${esc(c.title)}</h3>${paras}<a class="src" href="${esc(safeUrl(i.url))}" target="_blank" rel="noopener">${esc(t.src)}: ${esc(i.source)} ↗</a></article>`;
+  }).join(""):`<p>${esc(t.empty)}</p>`;
+  $("#more").hidden=list.length<=shown;
+  $("#demo").hidden=!isDemo;
+}
+document.querySelector(".langs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;lang=b.dataset.l;try{localStorage.setItem("gs-lang",lang)}catch(_){}ui()});
+$("#chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;src=b.dataset.s;shown=13;render()});
+$("#more").addEventListener("click",()=>{shown+=12;render()});
+
+function load(data,demo){items=[...data].sort((a,b)=>new Date(b.published)-new Date(a.published));isDemo=demo;ui()}
+load(DEMO,true);
+fetch("news.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(Array.isArray(d)&&d.length)load(d,false)}).catch(()=>{});
+setInterval(()=>fetch("news.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(Array.isArray(d)&&d.length)load(d,false)}).catch(()=>{}),300000);
+}
+</script>
+</body>
+</html>
