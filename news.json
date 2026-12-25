@@ -1,5 +1,59 @@
 [
  {
+  "id": "https://www.jpost.com/israel-news/article-919350",
+  "source": "Jerusalem Post",
+  "url": "https://www.jpost.com/israel-news/article-919350",
+  "published": "2026-12-25T09:09:09+00:00",
+  "ru": {
+   "title": "Конец маскам: полиция Израиля вводит строгий запрет на акциях протеста",
+   "body": "Законность и открытые лица. Полиция Израиля начинает действовать решительно: уже с ближайшей субботы вводится строгий запрет на ношение масок во время демонстраций правого толка. Генеральный инспектор Даниэль Леви однозначно подтвердил скорое вступление этой меры в силу.\nЭтому шагу предшествовало принципиальное заявление министра общественной безопасности Яира Голана. Министр пообещал положить конец практике, когда демонстранты используют закрывающие лица повязки наподобие тех, что носят террористы ХАМАС. Израильские улицы требуют честности, прозрачности и безусловного соблюдения порядка."
+  },
+  "en": {
+   "title": "Israel Police Enforce Mask Ban at Demonstrations Starting Saturday",
+   "body": "Transparency and public order will prevail on Israel's streets. Police Commissioner Daniel Levi has officially confirmed that officers will enforce a ban on face coverings during right-wing protests beginning this Saturday.\nThe decision follows a firm vow from Public Security Minister Yair Golan, who declared an end to Hamas-style face coverings during public demonstrations. Israel stands for accountability, and the law must apply without concealment or fear."
+  },
+  "he": {
+   "title": "משטרת ישראל תאכוף איסור עטיית מסכות בהפגנות החל מיום שבת",
+   "body": "סדר, שקיפות ומשמעת ברחובות ישראל. מפכ\"ל המשטרה, דניאל לוי, אישר באופן רשמי כי החל מיום שבת הקרוב תיאכף ההחלטה הנחרצת לאסור על עטיית מסכות במהלך הפגנות של הימין.\nההנחיה החדשה מגיעה בעקבות התחייבותו הברורה של השר לביטחון פנים, יאיר גולן, שהצהיר כי לא יתאפשר עוד שימוש בכיסויי פנים בנוסח חמאס בעת מחאות ברחובות. שלטון החוק והביטחון של אזרחי המדינה דורשים עמידה גלויה ללא פנים מוסתרות."
+  }
+ },
+ {
+  "id": "https://www.israelnationalnews.com/flashes/701494",
+  "source": "Arutz Sheva",
+  "url": "https://www.israelnationalnews.com/flashes/701494",
+  "published": "2026-12-25T08:50:27+00:00",
+  "ru": {
+   "title": "Саудовская газета: Трамп и Айзенкот могут скрывать планы удара по Ирану",
+   "body": "Согласно публикации Arutz Sheva со ссылкой на саудовскую газету, Дональд Трамп и Гади Айзенкот, возможно, преуменьшают вероятность нанесения очередного удара по Ирану.\n\nВ материале отмечается, что увеличение поставок боеприпасов и повышенная готовность ВВС Израиля рассматриваются изданием как признаки того, что публичные заявления могут расходиться с фактическими приготовлениями."
+  },
+  "en": {
+   "title": "Saudi Paper Suggests Trump and Eisenkot May Be Bluffing on Iran",
+   "body": "According to a report by Arutz Sheva citing a Saudi newspaper, Donald Trump and Gadi Eisenkot may be downplaying the prospect of another strike on Iran.\n\nThe Saudi publication points to an increase in ammunition shipments and the operational readiness of the Israeli Air Force as indicators that potential military options remain active despite public messaging."
+  },
+  "he": {
+   "title": "דיווח סעודי: טראמפ ואיזנקוט עשויים להמעיט בסיכויי תקיפה באיראן",
+   "body": "על פי דיווח ב'ערוץ 7' המסתמך על עיתון סעודי, דונלד טראמפ וגדי איזנקוט עשויים להמעיט בפומבי בסבירות להתרחשותה של תקיפה נוספת באיראן.\n\nהפרסום הסעודי מציין כי העלייה במשלוחי התחמושת ורמת המוכנות של חיל האוויר הישראלי מהוות סימנים לכך שההצהרות הפומביות אינן משקפות בהכרח את תמונת המצב בשטח."
+  }
+ },
+ {
+  "id": "https://www.israelnationalnews.com/flashes/701493",
+  "source": "Arutz Sheva",
+  "url": "https://www.israelnationalnews.com/flashes/701493",
+  "published": "2026-12-25T08:31:43+00:00",
+  "ru": {
+   "title": "Кибератаки на банки Индии: миллионы клиентов под ударом",
+   "body": "Цифровой фронт не знает передышки. Сразу семь банков в дружественной Индии сообщили о тяжелых киберинцидентах за последние месяцы. Удар оказался крайне болезненным: последствия атак затронули миллионы ни в чем не повинных клиентов.\nХакерские вылазки привели к несанкционированным финансовым переводам, массовым утечкам персональной информации и серьезным сбоям в банковском обслуживании. Технологическая защита и бдительность сегодня — это жизненно важный рубеж общей обороны свободного мира перед лицом хаоса."
+  },
+  "en": {
+   "title": "Cyber Assault on Indian Banks: Millions of Customers Affected",
+   "body": "The digital frontline is under relentless fire. Seven banks across India have reported serious cyber incidents over recent months. The consequences are staggering, directly disrupting the lives of millions of customers.\nThese hostile breaches resulted in unauthorized money transfers, severe leaks of personal data, and widespread service outages. Modern cyber resilience is no longer an afterthought; it is an essential fortress in defending our interconnected world against digital disruption."
+  },
+  "he": {
+   "title": "מתקפת סייבר על בנקים בהודו: מיליוני לקוחות נפגעו",
+   "body": "חזית הסייבר העולמית שוב בוערת. שבעה בנקים בהודו דיווחו בחודשים האחרונים על שורת תקריות סייבר קשות, אשר פגעו ישירות במיליוני לקוחות תמימים ברחבי המדינה.\nהמתקפות הזדוניות הללו הובילו להעברות כספים בלתי מורשות, דליפות חמורות של מידע אישי רגיש ושיבושים נרחבים בפעילות ובמתן השירותים. אבטחה טכנולוגית איננה רק עניין של מחשבים; היא מהווה כיום קו ביצור חיוני להגנה על היציבות והביטחון של העולם כולו."
+  }
+ },
+ {
   "id": "https://www.israelnationalnews.com/flashes/701447",
   "source": "Arutz Sheva",
   "url": "https://www.israelnationalnews.com/flashes/701447",
