@@ -1,5 +1,23 @@
 [
  {
+  "id": "https://www.jpost.com/israel-news/article-919797",
+  "source": "Jerusalem Post",
+  "url": "https://www.jpost.com/israel-news/article-919797",
+  "published": "2026-12-30T10:41:35+00:00",
+  "ru": {
+   "title": "Никаких уступок: канцелярия Айзенкота опровергла слухи об отводе сил",
+   "body": "Слухи и дезинформация не поколеблют твердую позицию Израиля. Канцелярия премьер-министра Гади Айзенкота решительно опровергла сообщение телеканала «Аль-Арабия» о якобы готовности еврейского государства согласиться на частичный отвод сил из Сирии, прямо назвав эти утверждения ложью.\nРанее на прошлой неделе глава правительства подтвердил готовность Израиля к диалогу с Соединенными Штатами по сирийскому вопросу. Однако рамки обозначены четко: это не мирный договор и не соглашение по безопасности. Защита национальных рубежей остается безусловным приоритетом."
+  },
+  "en": {
+   "title": "No Retreat: Eisenkot Rejects False Reports of Syria Withdrawal",
+   "body": "Israel stands firm against hostile disinformation. The office of Prime Minister Gadi Eisenkot directly branded an Al-Arabiya report claiming Israel would agree to a partial withdrawal from Syria as an outright lie.\nWhile Eisenkot confirmed last week that Israel agreed to engage in dialogue with the United States regarding Syria, the boundaries remain unmistakable. This process represents neither a peace agreement nor a security agreement. Israel will not compromise on its vital security imperatives."
+  },
+  "he": {
+   "title": "לשכת איזנקוט מבהירה: הדיווח על נסיגה מסוריה הוא שקר מוחלט",
+   "body": "שום ספין תקשורתי לא יערער את עמדתה האיתנה של ישראל. לשכתו של ראש הממשלה גדי איזנקוט דחתה בתוקף את הדיווח ברשת אל-ערביה, שייחס לו הסכמה לנסיגה חלקית משטחי סוריה, וכינתה את הדברים שקר מוחלט.\nבשבוע שעבר אישר איזנקוט כי ישראל נתנה את הסכמתה לדיאלוג עם ארצות הברית בנושא סוריה. עם זאת, הגבולות ברורים לחלוטין: אין מדובר בהסכם שלום ואף לא בהסכם ביטחוני. ביטחון המדינה עומד מעל לכל."
+  }
+ },
+ {
   "id": "https://www.israelnationalnews.com/flashes/701985",
   "source": "Arutz Sheva",
   "url": "https://www.israelnationalnews.com/flashes/701985",
@@ -36,6 +54,24 @@
   }
  },
  {
+  "id": "https://www.jpost.com/middle-east/article-919791",
+  "source": "Jerusalem Post",
+  "url": "https://www.jpost.com/middle-east/article-919791",
+  "published": "2026-12-30T09:39:43+00:00",
+  "ru": {
+   "title": "Суд в ОАЭ: пилот Flydubai готовил теракт в аэропорту Бен-Гурион",
+   "body": "Чудовищный теракт против Израиля удалось предотвратить. В Объединенных Арабских Эмиратах по обвинению в убийстве будут судить второго пилота авиакомпании Flydubai, планировавшего самоубийственную атаку.\n\nКак сообщил генеральный прокурор ОАЭ, злоумышленник намеревался направить пассажирский лайнер рейса Дубай — Тель-Авив прямо в терминал аэропорта Бен-Гурион. Катастрофа была намечена на 30 сентября.\n\nВраги еврейского государства готовы пойти на немыслимую жестокость, но их замыслы рушатся. Правосудие обязано ответить со всей строгостью."
+  },
+  "en": {
+   "title": "Flydubai Co-Pilot Faces Trial for Plot to Crash Plane into Ben Gurion Airport",
+   "body": "A monstrous terror plot against Israel was foiled. In the UAE, a Flydubai co-pilot is set to stand trial for murder after orchestrating a suicidal attack aimed directly at the Jewish state.\n\nAccording to the UAE attorney general, the suspect planned to crash a passenger flight from Dubai to Tel Aviv straight into a terminal at Ben Gurion Airport on September 30.\n\nThe hostility directed at Israel knows no limits, but deadly schemes will not prevail. The plotter must face the full severity of justice."
+  },
+  "he": {
+   "title": "משפט באמירויות: טייס פליי דובאי תכנן להתרסק בנתב\"ג",
+   "body": "אסון כבד נמנע. באיחוד האמירויות יעמוד לדין באשמת רצח טייס משנה של חברת פליי דובאי, לאחר שתכנן להוציא לפועל פיגוע התאבדות קטלני נגד ישראל.\n\nעל פי הודעת התובע הכללי של האמירויות, החשוד זמם לרסק טיסה מדובאי לתל אביב ישירות לתוך טרמינל בנמל התעופה בן גוריון ב-30 בספטמבר.\n\nשונאי ישראל מוכנים להגיע לקיצוניות מפלצתית, אך מזימת הדמים שלהם סוכלה. הצדק חייב להיעשות במלוא החומרה."
+  }
+ },
+ {
   "id": "https://www.israelnationalnews.com/flashes/701983",
   "source": "Arutz Sheva",
   "url": "https://www.israelnationalnews.com/flashes/701983",
@@ -51,6 +87,24 @@
   "he": {
    "title": "מבקר מדינת טקסס דורש החזר על השקעות באג\"ח ישראל",
    "body": "מבקר מדינת טקסס דרש באופן מפתיע החזר על השקעות המדינה באגרות חוב של ישראל. מהלך זה גרר תגובות וביקורת מצד אנשי אקדמיה.\nג'סטין מרלו, פרופסור למחקר מאוניברסיטת שיקגו, הבהיר בשיחה עם JNS כי המדינה דורשת מישראל משהו שישראל אינה מחויבת לעשות כלל. לדבריו של מרלו, טקסס מנסה לאכול את העוגה ולהשאיר אותה שלמה."
+  }
+ },
+ {
+  "id": "https://www.jpost.com/international/article-919777",
+  "source": "Jerusalem Post",
+  "url": "https://www.jpost.com/international/article-919777",
+  "published": "2026-12-30T08:23:39+00:00",
+  "ru": {
+   "title": "Турция убирает С-400 ради F-35: конец опасной сделки",
+   "body": "Анкара сделала свой выбор. Турция завершила вывод российских зенитных ракетных комплексов С-400 ради соглашения с США по истребителям F-35.\n\nРоссийские системы, закупленные турками еще в 2019 году, наконец убраны. При этом профильное министерство так и не сообщило, куда именно перевезли этот арсенал. Безопасность на Ближнем Востоке требует предельной бдительности, но отказ от российских зенитных систем — это важный сигнал для всего свободного мира."
+  },
+  "en": {
+   "title": "Turkey Removes Russian S-400s Under US F-35 Agreement",
+   "body": "A significant strategic shift. Turkey has officially completed the removal of its Russian S-400 air defense systems in line with a deal with the United States regarding F-35 jets.\n\nThese systems, acquired by Ankara back in 2019, are now out of the picture. However, the ministry has remained silent on where the Russian batteries have actually been transferred. Regional security and stability require constant vigilance, and stepping away from Moscow's weapons is an essential development."
+  },
+  "he": {
+   "title": "טורקיה סילקה את מערכות ה-S-400 הרוסיות עבור עסקת ה-F-35",
+   "body": "שינוי כיוון משמעותי באזורנו. טורקיה השלימה את פינוין של מערכות ההגנה האווירית הרוסיות מדגם S-400, בהתאם להסכם מול ארצות הברית בנוגע למטוסי ה-F-35.\n\nהמערכות הללו, שנרכשו על ידי אנקרה עוד בשנת 2019, הוסרו מהשטח. עם זאת, המשרד הרלוונטי לא חשף לאן הועברו הכלים הרוסיים בפועל. ביטחון המזרח התיכון מחייב ערנות מתמדת, אך הנסיגה מהנשק הרוסי היא צעד בעל משמעות רבה עבור בעלות הברית."
   }
  },
  {
