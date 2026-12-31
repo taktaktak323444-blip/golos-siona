@@ -72,6 +72,42 @@
   }
  },
  {
+  "id": "https://www.jpost.com/israel-news/defense-news/article-919929",
+  "source": "Jerusalem Post",
+  "url": "https://www.jpost.com/israel-news/defense-news/article-919929",
+  "published": "2026-12-31T09:43:25+00:00",
+  "ru": {
+   "title": "Бдительность и забота: Рамат-Ган и Герцлия открыли бомбоубежища на выходные",
+   "body": "Безопасность граждан превыше всего. Власти Рамат-Гана и Герцлии приняли решение: общественные бомбоубежища в этих городах останутся открытыми на протяжении всех предстоящих выходных.\nЭто превентивная мера предосторожности со стороны муниципалитетов. Хотя официальные директивы Командования тыла ЦАХАЛа остаются неизменными, города демонстрируют ответственность и готовность защитить жителей в любой момент."
+  },
+  "en": {
+   "title": "Ramat Gan and Herzliya Open Shelters for Weekend as Precaution",
+   "body": "Vigilance and safety remain paramount. Municipal authorities in Ramat Gan and Herzliya have announced that public bomb shelters will stay open throughout the weekend.\nThis proactive measure was implemented purely as a precaution. Official guidelines from the IDF Home Front Command have not changed, yet local leaders are ensuring maximum readiness and peace of mind for their residents."
+  },
+  "he": {
+   "title": "ערנות מוגברת: רמת גן והרצליה פתחו את המקלטים הציבוריים לסוף השבוע",
+   "body": "ביטחון התושבים עומד תמיד בראש סדר העדיפויות. הרשויות המקומיות ברמת גן ובהרצליה החליטו להשאיר את המקלטים הציבוריים פתוחים לאורך כל סוף השבוע.\nההחלטה התקבלה כאמצעי זהירות מונע למען הציבור. זאת למרות שהנחיות פיקוד העורף של צה\"ל נותרו ללא שינוי, כשהערים פועלות מתוך אחריות ודאגה למוכנות מרבית."
+  }
+ },
+ {
+  "id": "https://www.jpost.com/israel-news/defense-news/article-919923",
+  "source": "Jerusalem Post",
+  "url": "https://www.jpost.com/israel-news/defense-news/article-919923",
+  "published": "2026-12-31T09:25:01+00:00",
+  "ru": {
+   "title": "Израиль выясняет статус помощи США на системы ПРО",
+   "body": "По сообщению The Jerusalem Post, израильские официальные лица стремятся прояснить ситуацию с дальнейшим американским финансированием систем противоракетной обороны страны.\n\nВ Израиле сохраняется неопределенность относительно того, распространяется ли решение Дональда Трампа о прекращении военной помощи на один миллиард долларов, предназначенный для систем «Железный купол», «Праща Давида» и «Хец» на следующие два года."
+  },
+  "en": {
+   "title": "Israel Seeks Clarity on US Missile Defense Funding",
+   "body": "According to The Jerusalem Post, Israeli officials are seeking clarification regarding the status of American funding for the nation's missile defense systems.\n\nUncertainty remains among officials over whether Donald Trump's decision to halt military aid encompasses the $1 billion allocated over the next two years for the Iron Dome, David's Sling, and Arrow systems."
+  },
+  "he": {
+   "title": "ישראל מבקשת הבהרות לגבי המימון האמריקני למערכות ההגנה",
+   "body": "על פי דיווח ב-Jerusalem Post, גורמים ישראליים פועלים לקבלת הבהרות בנוגע להמשך המימון האמריקני למערכות ההגנה מפני טילים.\n\nבקרב הגורמים הרשמיים שוררת אי-ודאות באשר לשאלה האם החלטתו של דונלד טראמפ להפסיק את הסיוע הצבאי כוללת גם סכום של מיליארד דולר, שהוקצה לשנתיים הקרובות עבור מערכות כיפת ברזל, קלע דוד וחץ."
+  }
+ },
+ {
   "id": "https://www.jpost.com/defense-and-tech/article-919919",
   "source": "Jerusalem Post",
   "url": "https://www.jpost.com/defense-and-tech/article-919919",
@@ -105,6 +141,24 @@
   "he": {
    "title": "אקסו-שלדים מתקדמים בדרך לצה\"ל: חברת אדג'ראן האמריקנית הוזמנה לישראל",
    "body": "עוצמתו של צה\"ל נשענת על שילוב של רוח לחימה וטכנולוגיה עילית. חברת הסטארט-אפ האמריקנית Edgerun Industries הוזמנה לישראל כדי לשתף פעולה עם צה\"ל.\nהחברה פועלת להביא את הטכנולוגיה שלה לארץ. מדובר במערכות אקסו-שלד ממונעות, שכבר נבדקו ונבחנו בשטח על ידי מאות חיילים אוקראינים.\nכעת, הפיתוחים המתקדמים הללו יעמדו לצד הלוחמים שלנו ויסייעו בחיזוק כוח המגן של ישראל."
+  }
+ },
+ {
+  "id": "https://www.jpost.com/israel-news/defense-news/article-919912",
+  "source": "Jerusalem Post",
+  "url": "https://www.jpost.com/israel-news/defense-news/article-919912",
+  "published": "2026-12-31T08:18:10+00:00",
+  "ru": {
+   "title": "Jerusalem Post: Кабинет безопасности соберется на фоне сообщений о позиции США по Ирану",
+   "body": "По сообщению The Jerusalem Post, военно-политический кабинет безопасности соберется в четверг для обсуждения вопросов, связанных с Ираном. Встреча назначена на фоне сообщений о растущей готовности США возобновить военные удары.\n\nИздание отмечает, что заседание состоится после того, как Дональд Трамп обсудил возможность нанесения ударов по Ирану, а Джей Ди Вэнс провел трехчасовые переговоры с Ницаном Алоном."
+  },
+  "en": {
+   "title": "Jerusalem Post: Security Cabinet to Meet on Iran Amid US Military Strike Discussions",
+   "body": "According to The Jerusalem Post, the security cabinet is scheduled to convene on Thursday to discuss Iran, following reports of an increasing willingness in the United States to resume military strikes.\n\nThe meeting follows discussions by Donald Trump regarding renewed strikes against Iran, alongside a three-hour discussion held between JD Vance and Nitzan Alon."
+  },
+  "he": {
+   "title": "ג'רוזלם פוסט: הקבינט המדיני-ביטחוני יתכנס ברקע הדיווחים על עמדת ארה\"ב בנוגע לאיראן",
+   "body": "על פי דיווח ב-Jerusalem Post, הקבינט המדיני-ביטחוני צפוי להתכנס ביום חמישי כדי לדון בסוגיית איראן, על רקע דיווחים בדבר נכונות גוברת בארצות הברית לחדש תקיפות צבאיות.\n\nבעיתון צוין כי הכינוס נקבע לאחר שדונלד טראמפ דן בחידוש התקיפות באיראן, ולאחר שג'יי די ואנס קיים שיחות שנמשכו שלוש שעות עם ניצן אלון."
   }
  },
  {
